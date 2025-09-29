@@ -1,0 +1,69 @@
+{
+  "usuarios": [
+    {
+      "id": "dcbd",
+      "dni": "0987316128",
+      "nombres": "Elizabeth",
+      "apellidos": "Rivera",
+      "fechaNacimiento": "2002-05-18",
+      "genero": "femenino",
+      "ciudad": "Cuenca",
+      "fechaCreacion": "2025-09-29T06:16:05.543Z",
+      "fechaActualizacion": "2025-09-29T06:16:05.543Z"
+    },
+    {
+      "id": "29b0",
+      "dni": "6543334444",
+      "nombres": "Santiago ",
+      "apellidos": "Valdez",
+      "fechaNacimiento": "2010-07-04",
+      "genero": "masculino",
+      "ciudad": "Quito",
+      "fechaCreacion": "2025-09-29T06:26:43.916Z",
+      "fechaActualizacion": "2025-09-29T06:26:43.916Z"
+    },
+    {
+      "id": "2c81",
+      "dni": "2938434333",
+      "nombres": "Denis",
+      "apellidos": "Zambrano",
+      "fechaNacimiento": "1990-04-05",
+      "genero": "masculino",
+      "ciudad": "Ambato",
+      "fechaCreacion": "2025-09-29T07:23:55.492Z",
+      "fechaActualizacion": "2025-09-29T07:23:55.492Z"
+    },
+    {
+      "id": "7ecb",
+      "dni": "4543653453",
+      "nombres": "Bethy",
+      "apellidos": "Campos",
+      "fechaNacimiento": "1995-09-07",
+      "genero": "otro",
+      "ciudad": "Loja",
+      "fechaCreacion": "2025-09-29T07:24:31.141Z",
+      "fechaActualizacion": "2025-09-29T07:24:31.141Z"
+    },
+    {
+      "id": "818f",
+      "dni": "5539022445",
+      "nombres": "Juan Carlos",
+      "apellidos": "Mendoza",
+      "fechaNacimiento": "1993-02-06",
+      "genero": "masculino",
+      "ciudad": "Manta",
+      "fechaCreacion": "2025-09-29T08:25:10.856Z",
+      "fechaActualizacion": "2025-09-29T08:25:10.856Z"
+    },
+    {
+      "dni": "6738920937",
+      "nombres": "Fabiola",
+      "apellidos": "Castro",
+      "fechaNacimiento": "1976-01-03",
+      "genero": "femenino",
+      "ciudad": "Ambato",
+      "id": "5455",
+      "fechaActualizacion": "2025-09-29T08:33:32.892Z"
+    }
+  ]
+}

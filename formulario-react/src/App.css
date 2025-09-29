@@ -1,0 +1,437 @@
+/* Reset y estilos base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #000000;
+  color: #e0e0e0;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.App {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.app-header {
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+  color: #ffffff;
+  padding: 2rem;
+  border-radius: 15px;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.9);
+  border: 1px solid #333;
+  position: relative;
+  width: 100%;
+}
+
+.app-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #8b0000, #dc143c, #8b0000);
+}
+
+.app-header h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  font-weight: 400;
+  text-shadow: 0 2px 10px rgba(139, 0, 0, 0.5);
+  color: #f5f5f5;
+}
+
+/* Main layout */
+.app-main {
+  display: grid;
+  grid-template-columns: 480px 480px;
+  gap: 2rem;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .app-main {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-main {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  body {
+    padding: 15px;
+  }
+}
+
+/* Sections */
+.formulario-section,
+.lista-section {
+  background: #0d0d0d;
+  border: 1px solid #333333;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+.formulario-section::before,
+.lista-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #8b0000, transparent);
+}
+
+.formulario-section h2,
+.lista-section h2 {
+  margin-bottom: 1.5rem;
+  color: #dc143c;
+  border-bottom: 2px solid #8b0000;
+  padding-bottom: 0.5rem;
+  font-weight: 500;
+  text-shadow: 0 1px 3px rgba(139, 0, 0, 0.3);
+}
+
+/* Formulario */
+.formulario-usuario {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #cccccc;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.9rem;
+  background: #1a1a1a;
+  border: 1px solid #444444;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Fix para el dropdown del select */
+.form-group select option {
+  background: #1a1a1a;
+  color: #e0e0e0;
+  padding: 0.5rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #8b0000;
+  background: #222222;
+  box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.3);
+}
+
+.form-group input::placeholder {
+  color: #666666;
+}
+
+/* Radio buttons */
+.radio-group {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: normal;
+  cursor: pointer;
+  color: #cccccc;
+  transition: color 0.3s ease;
+}
+
+.radio-group label:hover {
+  color: #dc143c;
+}
+
+.radio-group input[type="radio"] {
+  width: auto;
+  margin: 0;
+  accent-color: #8b0000;
+}
+
+/* Errores */
+.error {
+  color: #ff4757;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.2rem;
+  text-shadow: 0 1px 2px rgba(255, 71, 87, 0.3);
+}
+
+/* Botones */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-editar,
+.btn-eliminar {
+  padding: 0.9rem 1.8rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #8b0000 0%, #dc143c 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+  border: 1px solid #444;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(139, 0, 0, 0.6);
+  background: linear-gradient(135deg, #a00000 0%, #ff1744 100%);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #2c2c2c 0%, #555555 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(44, 44, 44, 0.4);
+  border: 1px solid #666;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(44, 44, 44, 0.6);
+  background: linear-gradient(135deg, #3c3c3c 0%, #666666 100%);
+}
+
+.btn-editar {
+  background: linear-gradient(135deg, #555555 0%, #777777 100%);
+  color: white;
+  font-size: 0.875rem;
+  padding: 0.7rem 1.2rem;
+  box-shadow: 0 4px 15px rgba(85, 85, 85, 0.3);
+  border: 1px solid #666;
+}
+
+.btn-editar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(85, 85, 85, 0.5);
+  background: linear-gradient(135deg, #666666 0%, #888888 100%);
+}
+
+.btn-eliminar {
+  background: linear-gradient(135deg, #8b0000 0%, #dc143c 100%);
+  color: white;
+  font-size: 0.875rem;
+  padding: 0.7rem 1.2rem;
+  box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+  border: 1px solid #444;
+}
+
+.btn-eliminar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.6);
+  background: linear-gradient(135deg, #a00000 0%, #ff1744 100%);
+}
+
+/* Lista de usuarios */
+.usuarios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+  max-height: 500px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Responsive para la grid */
+@media (max-width: 1200px) {
+  .usuarios-grid {
+    grid-template-columns: 1fr;
+    max-height: 400px;
+  }
+}
+
+.usuario-card {
+  background: #0d0d0d;
+  border: 1px solid #333333;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.usuario-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #8b0000, #dc143c, #8b0000);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.usuario-card:hover::before {
+  opacity: 1;
+}
+
+.usuario-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.9);
+  border-color: #8b0000;
+  background: #111111;
+}
+
+.usuario-info h3 {
+  color: #dc143c;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-shadow: 0 1px 3px rgba(220, 20, 60, 0.3);
+}
+
+.usuario-detalles p {
+  margin-bottom: 0.4rem;
+  color: #cccccc;
+  font-size: 0.85rem;
+}
+
+.usuario-detalles strong {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.usuario-acciones {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Estados especiales */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #dc143c;
+  font-size: 1.2rem;
+  background: #0d0d0d;
+  border-radius: 12px;
+  border: 1px solid #333;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.no-usuarios {
+  text-align: center;
+  padding: 3rem;
+  color: #888888;
+  background: #0d0d0d;
+  border-radius: 12px;
+  border: 1px solid #333;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.no-usuarios p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+/* Estadísticas */
+.usuarios-estadisticas {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+  border: 1px solid #8b0000;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(139, 0, 0, 0.2);
+}
+
+.usuarios-estadisticas p {
+  margin: 0;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Animaciones suaves */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.usuario-card {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Scrollbar gothic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #8b0000, #dc143c);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #a00000, #ff1744);
+}
